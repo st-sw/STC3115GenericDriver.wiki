@@ -3,6 +3,9 @@
 
 ## General
 
+### > What is SOC ?
+SOC mean State of Charge. It refer to the battery capacity in percentate (%)
+
 ### > I configured the fuel gauge, but is not reporting a good State of Charge. What to do ?
 Check if the STC3115 is running. You can use the REG_COUNTER information for purpose.
 If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.

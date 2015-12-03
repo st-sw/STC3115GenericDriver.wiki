@@ -28,6 +28,16 @@ If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.
 - After STC3115 powered-up, the gas gauge start the 3 first measurements, and stay in Standby mode, with REG_COUNTER value staying with value 3.
 - Once STC3115 is configured to be run (bit GG_RUN=1), the internal counter increases periodically, and is >3.
 
+### > The battery is fully charged, but the fuel gauge doesn't report 100% even after waiting 1 hour.
+The fuel gauge need to be configured depending on the battery characteristics connected to it.
+The battery configuration is managed thanks to 2 registers:
+- VM_CNF : Voltage Mode CONFiguration 
+- CC_CNF : Coulomb Counter CONFiguration (used in Mixed mode only)
+
+If these parameters are incorrect, the reported battery SoC will be wrong.
+Most of the time, it is the battery internal impedance Rint which is incorrect. There are several ways to measure the Rint of a battery. 
+Modify Rint in the formula, and the reported SoC will change too.
+
 ### > Is the gas gauge internal RAM cleared after a Soft reset ?
 Yes. Information is kept in the RAM for re-use.
 

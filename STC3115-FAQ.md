@@ -21,12 +21,16 @@ The most critical estimation is to get the 0% and 100% accurately:
 It depends on the layout around the Sense resistor. The resistor precision.
 But the Voltage monitoring of the resistor is still 0.25%.
 
-### > I configured the fuel gauge, but is not reporting a good State of Charge. What to do ?
-Check if the STC3115 is running. You can use the REG_COUNTER information for purpose.
+### > I configured the fuel gauge, but it doesn't seem to work. It is not reporting a good State of Charge and the current is wrong. What to do ?
+First check if the STC3115 is running. You can use the REG_COUNTER information for purpose.
 If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.
 
 - After STC3115 powered-up, the gas gauge start the 3 first measurements, and stay in Standby mode, with REG_COUNTER value staying with value 3.
 - Once STC3115 is configured to be run (bit GG_RUN=1), the internal counter increases periodically, and is >3.
+
+### > The STC3115 doesn't run. What is the cause ?
+Be sure that BATD pin is at low level.
+When BATD is high level, the fuel gauge detect that the battery is not connected, and it resets itselft continuously until a battery is connected or the BATD pin is forced to level '0'.
 
 ### > The battery is fully charged, but the fuel gauge doesn't report 100% even after waiting 1 hour.
 The fuel gauge need to be configured depending on the battery characteristics connected to it.

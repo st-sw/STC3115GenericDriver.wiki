@@ -4,7 +4,8 @@
 ## General
 
 ### > What is SOC ?
-SOC mean State Of Charge. It refers to the battery capacity in percentage (%)
+SoC means **S**tate **O**f **C**harge. It refers to the battery capacity in percentage (%)
+The SOC of a battery is very difficult to estimate as a battery doesn't have a linear behavior. So a specific algorithm is needed to estimate the battery state of charge with the best accuracy.
 
 ### > What is Voltage monitoring accuracy ?
 0.25%
@@ -31,5 +32,4 @@ The IC layout is very important to get the best accuracy with the Gas gauge. Fol
 ### > How to use the Soft-reset.
 In a standard case, the Software reset should not be used often. Only when critical errors occur, or during SW development for easier debug (without removing the battery every time).
 
-
-***
+_(End of file)_

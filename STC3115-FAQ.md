@@ -15,10 +15,11 @@ The most critical estimation is to get the 0% and 100% accurately:
 - Detect 100% not too late to avoid damaging the battery
 
 ### > What is Voltage monitoring accuracy ?
-0.25%
+0.25% @25°C
 
 ### > What is Current monitoring accuracy ?
-It depends on the layout around the Sense resistor
+It depends on the layout around the Sense resistor. The resistor precision.
+But the Voltage monitoring of the resistor is still 0.25%.
 
 ### > I configured the fuel gauge, but is not reporting a good State of Charge. What to do ?
 Check if the STC3115 is running. You can use the REG_COUNTER information for purpose.

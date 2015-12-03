@@ -4,7 +4,13 @@
 ## General
 
 ### > What is SOC ?
-SOC mean State of Charge. It refer to the battery capacity in percentate (%)
+SOC mean State Of Charge. It refers to the battery capacity in percentage (%)
+
+### > What is Voltage monitoring accuracy ?
+0.25%
+
+### > What is Current monitoring accuracy ?
+It depends on the layout around the Sense resistor
 
 ### > I configured the fuel gauge, but is not reporting a good State of Charge. What to do ?
 Check if the STC3115 is running. You can use the REG_COUNTER information for purpose.

@@ -13,5 +13,8 @@ If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.
 ### - Is the gas gauge internal RAM cleared after a Soft reset ?
 Yes. Information is kept in the RAM for re-use.
 
+## Hardware specific
+
+## Software specific
 
 ***

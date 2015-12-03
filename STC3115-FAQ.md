@@ -19,5 +19,8 @@ The IC layout is very important to get the best accuracy with the Gas gauge. Fol
 
 
 ## Software specific
+### > How to use the Soft-reset.
+In a standard case, the Software reset should not be used often. Only when critical errors occur, or during SW development for easier debug (without removing the battery every time).
+
 
 ***

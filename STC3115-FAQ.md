@@ -20,8 +20,8 @@ The most critical estimation is to get the 0% and 100% accurately:
 0.25% @25°C
 
 ### > What is Current monitoring accuracy ?
-It depends on the layout around the Sense resistor. The resistor precision.
-But the Voltage monitoring of the resistor is still 0.25%.
+It depends on the layout around the Sense resistor, The resistor precision, and the temperature.
+But the Voltage monitoring at the resistor terminal is still 0.25%.
 
 For best accuracy, the fuel gauge must be soldered the closest possible to the battery.
 

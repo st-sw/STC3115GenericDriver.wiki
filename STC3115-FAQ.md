@@ -6,7 +6,7 @@
 ### > What is the SOC ?
 SoC means **S**tate **O**f **C**harge. It refers to the battery capacity in percentage (%).
 
-The SOC of a battery is very difficult to estimate in specific use cases as a battery doesn't have a linear behavior (e.g. a short Current peak with a big voltage drop should not decrease the SOC from 90% to 50%). So a specific algorithm is needed to estimate the battery state of charge with the best accuracy hroughout a bunch of different use cases.
+The SOC of a battery is very difficult to estimate in specific use cases as a battery doesn't have a linear behavior (e.g. a short Current peak with a big voltage drop should not decrease the SOC from 90% to 50%). So a specific algorithm is needed to estimate the battery state of charge with the best accuracy throughout a bunch of different use cases.
 
 The most critical estimation is to get the 0% and 100% accurately:
 - Detect 0% not too late to avoid the application is powered down without saving the user data.

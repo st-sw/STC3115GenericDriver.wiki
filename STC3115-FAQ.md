@@ -23,6 +23,8 @@ The most critical estimation is to get the 0% and 100% accurately:
 It depends on the layout around the Sense resistor. The resistor precision.
 But the Voltage monitoring of the resistor is still 0.25%.
 
+For best accuracy, the fuel gauge must be soldered the closest possible to the battery.
+
 ### > I configured the fuel gauge, but it doesn't seem to work. It is not reporting a good State of Charge and the current is wrong. What to do ?
 First check if the STC3115 is running. You can use the REG_COUNTER information for purpose.
 If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.

@@ -36,7 +36,7 @@ If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.
 Be sure that BATD pin is at low level.
 When BATD pin is high level, the fuel gauge detects that the battery is not connected, and it resets itself continuously until a battery is connected or the BATD pin is forced to level '0'.
 
-If you don't use the Battery detection feature, you can force BATD pin to GND.
+If you don't use the Battery detection feature, you can force BATD pin to GND (pull-down resistor).
 
 *  ![Figure](https://github.com/st-sw/STC3115GenericDriver/blob/master/www/Pictures/Figure%203%20-%20STC3115%20BatD%20schematic%20if%20the%20BatD%20feature%20is%20disabled%20or%20not%20used.png)
 

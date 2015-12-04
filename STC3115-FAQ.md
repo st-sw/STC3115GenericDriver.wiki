@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 **Device:** STC3115 fuel gauge from STMicroelectronics
-**Keywords:** STC3115 FAQ
+
+_Keywords: STC3115 FAQ / Fuel gauge / Gas gauge / battery monitoring_
 
 ## General
 
@@ -58,3 +59,4 @@ The IC layout is very important to get the best accuracy with the Gas gauge. Fol
 In a standard case, the Software reset should not be used often. Only when critical errors occur, or during SW development for easier debug (without removing the battery every time).
 
 _(End of file)_
+

@@ -68,3 +68,8 @@ In a standard case, the Software reset should not be used often. Only when criti
 
 _(End of file)_
 
+
+***
+
+**Notice:**
+The information contained on this page can be changed, corrected, enhanced, modified, and improved at any time without notice.

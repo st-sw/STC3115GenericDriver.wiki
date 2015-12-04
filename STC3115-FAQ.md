@@ -5,7 +5,7 @@ _Keywords: STC3115 FAQ / Fuel gauge / Gas gauge / battery monitoring_
 
 ## General
 
-### > What is the SOC ?
+### > What is the battery SOC ?
 SoC means **S**tate **O**f **C**harge. It refers to the battery capacity in percentage (%).
 
 The SOC of a battery is very difficult to estimate in specific use cases as a battery doesn't have a linear behavior (e.g. a short Current peak with a big voltage drop should not decrease the SOC from 90% to 50%). So a specific algorithm is needed to estimate the battery state of charge with the best accuracy throughout a bunch of different use cases.
@@ -47,6 +47,10 @@ The battery configuration is managed thanks to 2 registers:
 If these parameters are incorrect, the reported battery SoC will be wrong.
 Most of the time, it is the battery internal impedance Rint which is incorrect. There are several ways to measure the Rint of a battery. 
 Modify Rint in the formula, and the reported SoC will change too.
+
+Check also the OCV curve points are correct (see OCV registers), and it corresponds to the battery connected.
+
+OCV is the Open Circuit Voltage (when no current flows through the battery).
 
 ### > Is the gas gauge internal RAM cleared after a Soft reset ?
 Yes. Information is kept in the RAM for re-use.

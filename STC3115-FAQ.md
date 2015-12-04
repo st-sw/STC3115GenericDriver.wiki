@@ -57,12 +57,14 @@ OCV is the Open Circuit Voltage (when no current flows through the battery).
 ### > Is the gas gauge internal RAM cleared after a Soft reset ?
 Yes. Information is kept in the RAM for re-use.
 
-## Hardware specific
-### > I don't get the 0.5% accuracy for the SoC reported.
+## # Hardware specific
+### > I don't get the 1% accuracy for the SoC reported.
 The IC layout is very important to get the best accuracy with the Gas gauge. Follow the layout recommendation in the App Note.
 
+The input parameters used for STC3115 configuration are also important to get the best accuracy.
 
-## Software specific
+
+## # Software specific
 ### > How to use the Soft-reset.
 In a standard case, the Software reset should not be used often. Only when critical errors occur, or during SW development for easier debug (without removing the battery every time).
 

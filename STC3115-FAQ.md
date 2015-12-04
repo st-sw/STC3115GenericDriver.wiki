@@ -26,11 +26,11 @@ But the Voltage monitoring of the resistor is still 0.25%.
 For best accuracy, the fuel gauge must be soldered the closest possible to the battery.
 
 ### > I configured the fuel gauge, but it doesn't seem to work. It is not reporting a good State of Charge and the current is wrong. What to do ?
-First check if the STC3115 is running. You can use the REG_COUNTER information for purpose.
+First check if the STC3115 is running. You can use the REG_COUNTER information for this purpose.
 If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.
 
-- After STC3115 powered-up, the gas gauge start the 3 first measurements, and stay in Standby mode, with REG_COUNTER value staying with value 3.
-- Once STC3115 is configured to be run (bit GG_RUN=1), the internal counter increases periodically, and is >3.
+- After STC3115 powered-up, the gas gauge start the 3 first measurements, and stay in Standby mode, with REG_COUNTER frozen and keeping the value 3.
+- Once STC3115 is configured to be run (bit GG_RUN=1), the internal counter increases periodically, and it is >3 (greater than 3).
 
 ### > The STC3115 doesn't run. What is the cause ?
 Be sure that BATD pin is at low level.

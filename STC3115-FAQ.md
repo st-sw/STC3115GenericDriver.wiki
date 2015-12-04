@@ -1,5 +1,6 @@
 # Frequently Asked Questions
 **Device:** STC3115 fuel gauge from STMicroelectronics
+**Keywords:** STC3115 FAQ
 
 ## General
 

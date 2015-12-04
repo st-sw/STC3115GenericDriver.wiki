@@ -30,7 +30,9 @@ If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.
 
 ### > The STC3115 doesn't run. What is the cause ?
 Be sure that BATD pin is at low level.
-When BATD is high level, the fuel gauge detect that the battery is not connected, and it resets itselft continuously until a battery is connected or the BATD pin is forced to level '0'.
+When BATD pin is high level, the fuel gauge detects that the battery is not connected, and it resets itself continuously until a battery is connected or the BATD pin is forced to level '0'.
+
+If you don't use the Battery detection feature, you can force BATD pin to GND.
 
 ### > The battery is fully charged, but the fuel gauge doesn't report 100% even after waiting 1 hour.
 The fuel gauge need to be configured depending on the battery characteristics connected to it.

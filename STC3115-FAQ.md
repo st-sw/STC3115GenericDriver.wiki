@@ -55,7 +55,7 @@ Check also the OCV curve points are correct (see OCV registers), and it correspo
 OCV is the Open Circuit Voltage (when no current flows through the battery).
 
 ### > Is the gas gauge internal RAM cleared after a Soft reset ?
-No. All registers (including RAM) are cleared with a Reset.
+Yes. All registers (including RAM registers) are cleared with a Reset.
 
 If you need to keep the RAM values after a reset, you need to copy them first to another memory (before reset), and then copy them back in RAM registers after reset.
 If the Fuel gauge will be powered down (e.g when battery is empty) and you need to keep the lastest values of RAM registers, thus you have to copy the RAM values in a non-volatile memory first, and then power down the fuel gauge.
@@ -73,10 +73,10 @@ The input parameters used for STC3115 configuration are also important to get th
 ### > How to use the Soft-reset.
 In a standard case, the Software reset should not be used often. Only when critical errors occur, or during SW development for easier debug (without removing the battery every time).
 
-_(End of file)_
-
 
 ***
 
 **Notice:**
 The information contained on this page can be changed, corrected, enhanced, modified, and improved at any time without notice.
+
+_(End of file)_

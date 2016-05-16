@@ -98,6 +98,12 @@ The mixed mode of STC3115 (voltage + current) switches automatically to Voltage 
 The REG_CURRENT_THRES register contains the threshold value when it switches from one mode to the other one.
 
 
+### > Do I need to change the CC_CNF register during monitoring of the battery ?
+CC_CNF is fixed and does not need to be change on short term. It can be updated on long term to fit with battery aging.
+
+By default, CC_CNF value has to be set with the equation  mentioned in the datasheet to be in line with the fresh battery parameters.
+
+
 ## # Hardware specific
 ### > I don't get the 1% accuracy for the SoC reported.
 The IC layout is very important to get the best accuracy with the Gas gauge. Follow the layout recommendation in the App Note.

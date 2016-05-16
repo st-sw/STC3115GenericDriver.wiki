@@ -106,6 +106,14 @@ The input parameters used for STC3115 configuration are also important to get th
 
 
 ## # Software specific
+### > What is the minimum Software configuration to do at init to get the State of Charge ?
+The initialization sequence is described in the file:  
+“STC3115 init sequence pseudo-code.txt”
+
+Note that if the battery specific information is not added in the init sequence, you will still get a SoC value, but the accuracy will be wrong.
+Compute the proper battery information to set in STC3115 register to get the best accuracy.
+
+
 ### > How to use the Soft-reset.
 In a standard case, the Software reset should not be used often. Only when critical errors occur, or during SW development for easier debug (without removing the battery every time).
 

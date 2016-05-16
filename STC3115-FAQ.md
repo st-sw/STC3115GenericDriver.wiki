@@ -132,6 +132,16 @@ The IC layout is very important to get the best accuracy with the Gas gauge. Fol
 
 The input parameters used for STC3115 configuration are also important to get the best accuracy.
 
+### > How critical is the internal resistance of the battery?  
+(I don’t know what it is.  So, I used the generic 200 Ohms value that the driver uses if the internal resistance is unknown.)  How much will this affect the results if it is off by 2 for example (i.e. if the internal resistance is actually 100 Ohms)?
+
+The 200 value is in mOhms and is the standard value we can observe for classical batteries. This value has a huge effect only if current is huge and STC3115 configured in power saving mode (Voltage mode).  
+For a quick first test, to keep the 200 value is enough. But it must be changed for better accuracy.
+
+### > We didn’t follow the layout recommendations for the STC311. So some of the priority 1 rules in AN4324 have not been met.  Most specifically, the dedicated, short traces for the current sense resistor (both the CG and the GND sides) have not been provided.  And the GND side of the current sense resistor is directly connected to the ground plane without a separate trace to the STC3115 GND pin.  How severely can this affect the performance of the STC3115?
+
+Commonly the non-separation of the STC3115 GND line from ground plane generates about 10% error on current measurement. This is in case STC3115 is located close to sense resistor, it will be much higher if the sense is far from STC3115, increasing by a lot the sense resistor equivalent impedance. 
+If the current you have to sense is low (below 100mA) in your application, then you can use STC3115 in power saving mode (voltage mode only) with a well configured OCV curve. It will workaround the current measurement issue.
 
 ## # Software specific
 ### > What is the minimum Software configuration to do at init to get the State of Charge ?

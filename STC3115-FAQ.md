@@ -35,6 +35,15 @@ It embeds several features to achieve accurately the monitoring of removable bat
 
 These features allow to provide an accurate battery monitoring without adding battery complexity and extra cost.
 
+### > 1.1	I have initialized the device properly. I read the registers but I can’t get a correct value for SoC or Temperature or Counter. Why?
+
+There should be a hardware issue.
+Check the BATD/CD pin level.
+Check the power supply voltage (VCC> 2.7V)
+Check the device soldering.
+Check the sense Resistor is connected.
+Check the I2C communication is working.
+
 
 ### > I configured the fuel gauge, but it doesn't seem to work. It is not reporting a good State of Charge and the current is wrong. What to do ?
 First check if the STC3115 is running. You can use the REG_COUNTER information for this purpose.
@@ -43,7 +52,16 @@ If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.
 - After STC3115 powered-up, the gas gauge start the first measurements (V, I, T), and stays in Standby mode with REG_COUNTER frozen (not counting) and keeping the value 3.
 - Once STC3115 is configured to be run (bit GG_RUN=1), the internal counter increases periodically, and it is >3 (greater than 3).
 
+once bit GG_RUN is set to 1, the monitoring process starts:
+-	Battery Voltage is available after 0.5s
+-	Battery Current is available after 1s
+-	Device Temperature is available after 4s
+-	Conversion counter is incremented every 0.5s
+
 ### > The STC3115 doesn't run. What is the cause ?
+The BATD (Battery Detection) feature is used to check the battery presence at init.
+The BATD must be low level (‘0’) in normal conditions.
+
 Be sure that BATD pin is at low level.
 When BATD pin is high level, the fuel gauge detects that the battery is not connected, and it resets itself continuously until a battery is connected or the BATD pin is forced to level '0'.
 

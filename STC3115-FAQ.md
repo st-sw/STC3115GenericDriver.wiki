@@ -39,12 +39,11 @@ These features allow to provide an accurate battery monitoring without adding ba
 
 There should be a hardware issue.
 
-Check the BATD/CD pin level.
-
+Check the BATD/CD pin level  
 Check the power supply voltage (VCC> 2.7V)   
-Check the device soldering.
-Check the sense Resistor is connected.
-Check the I2C communication is working.
+Check the device soldering.  
+Check the sense Resistor is connected.  
+Check the I2C communication is working.  
 
 
 ### > I configured the fuel gauge, but it doesn't seem to work. It is not reporting a good State of Charge and the current is wrong. What to do ?

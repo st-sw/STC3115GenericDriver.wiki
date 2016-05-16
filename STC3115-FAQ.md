@@ -104,6 +104,13 @@ CC_CNF is fixed and does not need to be change on short term. It can be updated 
 
 By default, CC_CNF value has to be set with the equation  mentioned in the datasheet to be in line with the fresh battery parameters.
 
+### > How to improve the initial battery accuracy ?
+- Do not charge the battery at the same time than Gas gauge perform the 1st measurements.
+You can use the CD pin (Charge Disable) for that purpose.
+
+Initial accuracy is given by:
+- VM_CNF and CC_CNF registers. Provide an accurate value for these registers based your the battery characteristics and hardware configuration used.
+- The OCV_TAB registers. It is the direct translation of measured voltage to SOC under a necessary assumption of relaxed battery.
 
 ## # Hardware specific
 ### > I don't get the 1% accuracy for the SoC reported.

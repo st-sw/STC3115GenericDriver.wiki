@@ -35,10 +35,12 @@ It embeds several features to achieve accurately the monitoring of removable bat
 
 These features allow to provide an accurate battery monitoring without adding battery complexity and extra cost.
 
-### > 1.1	I have initialized the device properly. I read the registers but I can’t get a correct value for SoC or Temperature or Counter. Why?
+### > I have initialized the device properly. I read the registers but I can’t get a correct value for SoC or Temperature or Counter. Why?
 
 There should be a hardware issue.
+
 Check the BATD/CD pin level.
+
 Check the power supply voltage (VCC> 2.7V)
 Check the device soldering.
 Check the sense Resistor is connected.

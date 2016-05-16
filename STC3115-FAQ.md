@@ -119,6 +119,16 @@ Initial accuracy is given by:
 - VM_CNF and CC_CNF registers. Provide an accurate value for these registers based your the battery characteristics and hardware configuration used.
 - The OCV_TAB registers. It is the direct translation of measured voltage to SOC under a necessary assumption of relaxed battery.
 
+### > The SOC computed by the Gas gauge is wrong. The 100% (battery full) is reached much too soon. How to correct this ?
+
+The accuracy to reach 100% and 0% is dependant on VM_CNF register.
+The formula is:  
+VM_CNF = Ri x Cnom / 977.78
+
+The Battery Impedance (Ri) to specify in the formula is in reality the equivalent impedance seen from the STC311x point of view.
+So it means it includes the Battery internal impedance, but also the extra impedance on the board (tracks impedance, ...).
+
+
 
 ### > Is it possible to change the I2C address on the STC3115 ? 
 _**I have 2 batteries, so I use 2 fuel gauges but I only have one I2C bus on my microcontroller.**_

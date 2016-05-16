@@ -13,7 +13,7 @@ The SOC of a battery is very difficult to estimate in specific use cases as a ba
 The most critical estimation is to get the 0% and 100% accurately:
 - Detect 0% not too late to avoid the application is powered down without saving the user data.
 - Detect 0% not too early to avoid stopping the application too early whereas the battery has still enough power to supply the application.
-- Detect 100% not too early to avoid to not charge the battery at its full capacity
+- Detect 100% not too early to avoid to not charge the battery at its full capacity (this is usually managed by the battery charger IC, based on a charging current threshold value)
 - Detect 100% not too late to avoid damaging the battery
 
 ### > What is Voltage monitoring accuracy ?

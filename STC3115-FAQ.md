@@ -97,6 +97,7 @@ Once the Gas gauge is powered up again (e.g battery charged starting at mininum 
 The mixed mode of STC3115 (voltage + current) switches automatically to Voltage mode only when the flowing current is too small. Because in this case, the Voltage mode result is more preponderant and accurate than Current result (close to 0 mA).
 The REG_CURRENT_THRES register contains the threshold value when it switches from one mode to the other one.
 
+You can read register REG_GG_VM to check which mode is currently used by the algorithm.
 
 ### > Do I need to change the CC_CNF register during monitoring of the battery ?
 CC_CNF is fixed and does not need to be change on short term. It can be updated on long term to fit with battery aging.

@@ -25,6 +25,17 @@ But the Voltage monitoring at the resistor terminal is still 0.25%.
 
 For best accuracy, the fuel gauge must be soldered the closest possible to the battery.
 
+### > What are the main features of STC3115 ?
+The STC3115 is a system side gas gauge which is especially designed for system with removable batteries as well as soldered batteries. 
+
+It embeds several features to achieve accurately the monitoring of removable batteries as well as soldered batteries: 
+-	battery swap detection is performed thanks to BATD pin to detect a battery removal, exchange… and restart tracking from point 0.
+-	An initial OCV measurement is performed at battery insertion (before application start-up), this allow the battery SOC to be accurately detected under low current conditions.
+-	A RAM area is integrated into the STC3115 to save context at application switch OFF to be able to recover battery information.
+
+These features allow to provide an accurate battery monitoring without adding battery complexity and extra cost.
+
+
 ### > I configured the fuel gauge, but it doesn't seem to work. It is not reporting a good State of Charge and the current is wrong. What to do ?
 First check if the STC3115 is running. You can use the REG_COUNTER information for this purpose.
 If the Gas gauge is running, the REG_COUNTER is incremented every 0.5s.

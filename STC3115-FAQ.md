@@ -29,7 +29,7 @@ For best accuracy, the fuel gauge must be soldered the closest possible to the b
 The STC3115 is a system side gas gauge which is especially designed for system with removable batteries as well as soldered batteries. 
 
 It embeds several features to achieve accurately the monitoring of removable batteries as well as soldered batteries: 
-- Avoid SOC jumb
+- Avoid SOC jump (e.g. avoid jumping from 90% to 40% when starting a high current application which generate a temporary voltage drop) 
 -	battery swap detection is performed thanks to BATD pin to detect a battery removal, exchange… and restart tracking from point 0.
 -	An initial OCV measurement is performed at battery insertion (before application start-up), this allow the battery SOC to be accurately detected under low current conditions.
 -	A RAM area is integrated into the STC3115 to save context at application switch OFF to be able to recover battery information.

@@ -61,6 +61,11 @@ If you need to keep the RAM values after a reset, you need to copy them first to
 If the Fuel gauge will be powered down (e.g when battery is empty) and you need to keep the lastest values of RAM registers, thus you have to copy the RAM values in a non-volatile memory first, and then power down the fuel gauge.
 Once the Gas gauge is powered up again (e.g battery charged starting at mininum 2.7V), you can load the save value in the STC31115 RAM registers, so that the algorithm can continue to run properly with the latest battery information (in case the battery has not been removed).
 
+### > Why the mixed mode of STC3115 switches sometimes to Voltage mode?
+
+The mixed mode of STC3115 (voltage + current) switches automatically to Voltage mode only when the flowing current is too small. Because in this case, the Voltage mode result is more preponderant and accurate than Current result (close to 0 mA).
+The REG_CURRENT_THRES register contains the threshold value when it switches from one mode to the other one.
+
 
 ## # Hardware specific
 ### > I don't get the 1% accuracy for the SoC reported.

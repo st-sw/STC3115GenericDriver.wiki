@@ -29,11 +29,18 @@ For best accuracy, the fuel gauge must be soldered the closest possible to the b
 The STC3115 is a system side gas gauge which is especially designed for system with removable batteries as well as soldered batteries. 
 
 It embeds several features to achieve accurately the monitoring of removable batteries as well as soldered batteries: 
+- Avoid SOC jumb
 -	battery swap detection is performed thanks to BATD pin to detect a battery removal, exchange… and restart tracking from point 0.
 -	An initial OCV measurement is performed at battery insertion (before application start-up), this allow the battery SOC to be accurately detected under low current conditions.
 -	A RAM area is integrated into the STC3115 to save context at application switch OFF to be able to recover battery information.
 
 These features allow to provide an accurate battery monitoring without adding battery complexity and extra cost.
+
+### > What kind of battery can I used with the gas gauge ?
+STC311x devices are designed for li-ion, li-polymer  batteries or primary cells.
+
+Li-ion and li-polymer chemistry have generally the specificity to have a sloping OCV curve which is monitorable by the voltage mode (low power mode).
+
 
 ### > I have initialized the device properly. I read the registers but I can’t get a correct value for SoC or Temperature or Counter. Why?
 

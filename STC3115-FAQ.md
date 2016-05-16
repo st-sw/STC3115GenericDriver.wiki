@@ -119,6 +119,13 @@ Initial accuracy is given by:
 - VM_CNF and CC_CNF registers. Provide an accurate value for these registers based your the battery characteristics and hardware configuration used.
 - The OCV_TAB registers. It is the direct translation of measured voltage to SOC under a necessary assumption of relaxed battery.
 
+
+### > Is it possible to change the I2C address on the STC3115 ? I have 2 batteries, so I used 2 fuel gauge but only have one I2C bus on my microcontroller.
+No, I2C address is not configurable.  
+If you use several gas gauge device with the same I2C address, you must use independant I2C buses.
+
+If you don't have enough I2C interfaces on your Microcontroller, you can use an emulated I2C on standard GPIO to have a second I2C bus. It is working well on several platforms (even in commercial products).
+
 ## # Hardware specific
 ### > I don't get the 1% accuracy for the SoC reported.
 The IC layout is very important to get the best accuracy with the Gas gauge. Follow the layout recommendation in the App Note.

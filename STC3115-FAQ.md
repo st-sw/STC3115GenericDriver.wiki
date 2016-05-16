@@ -128,6 +128,12 @@ If you use several gas gauge devices with the same I2C address, you must use ind
 
 If you don't have enough I2C interfaces on your Microcontroller, you can use an emulated I2C on standard GPIO to have a second I2C bus. It works well on several platforms (even in commercial products).
 
+
+### > What is the maximum SOC value (in %) when charging?
+
+SOC register is clamped to 125% in case of charging.  
+At battery insertion the SOC is clamped to 100%. But the 125% clamp is used to be able to track the battery even if its capacity is higher than the one specified. (this is not the normal case)
+
 ## # Hardware specific
 ### > I don't get the 1% accuracy for the SoC reported.
 The IC layout is very important to get the best accuracy with the Gas gauge. Follow the layout recommendation in the App Note.

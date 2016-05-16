@@ -120,7 +120,9 @@ Initial accuracy is given by:
 - The OCV_TAB registers. It is the direct translation of measured voltage to SOC under a necessary assumption of relaxed battery.
 
 
-### > Is it possible to change the I2C address on the STC3115 ? I have 2 batteries, so I use 2 fuel gauges but I only have one I2C bus on my microcontroller.
+### > Is it possible to change the I2C address on the STC3115 ? 
+_**I have 2 batteries, so I use 2 fuel gauges but I only have one I2C bus on my microcontroller.**_
+
 No, I2C address is not configurable.  
 If you use several gas gauge devices with the same I2C address, you must use independant I2C buses.
 

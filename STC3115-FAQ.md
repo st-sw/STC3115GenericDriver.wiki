@@ -41,7 +41,7 @@ There should be a hardware issue.
 
 Check the BATD/CD pin level.
 
-Check the power supply voltage (VCC> 2.7V)
+Check the power supply voltage (VCC> 2.7V)   
 Check the device soldering.
 Check the sense Resistor is connected.
 Check the I2C communication is working.
@@ -73,6 +73,7 @@ If you don't use the Battery detection feature, you can force BATD pin to GND (p
 
 ### > The battery is fully charged, but the fuel gauge doesn't report 100% even after waiting 1 hour.
 The fuel gauge need to be configured depending on the battery characteristics connected to it.
+
 The battery configuration is managed thanks to 2 registers:
 - VM_CNF : Voltage Mode CONFiguration 
 - CC_CNF : Coulomb Counter CONFiguration (used in Mixed mode only)

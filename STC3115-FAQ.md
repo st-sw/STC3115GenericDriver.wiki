@@ -114,6 +114,7 @@ By default, CC_CNF value has to be set with the equation  mentioned in the datas
 ### > How to improve the initial battery accuracy ?
 - Do not charge the battery at the same time than Gas gauge perform the 1st measurements.
 You can use the CD pin (Charge Disable) for that purpose.
+- Use a relaxed battery. If the battery has just been stressed (charged or discharged at high current), the chemistry inside the battery won't be stable, and it will result in a inaccurate Capacity and Voltage. Let the battery relax for 30min to get ready to be used in proper condition.
 
 Initial accuracy is given by:
 - VM_CNF and CC_CNF registers. Provide an accurate value for these registers based your the battery characteristics and hardware configuration used.

@@ -154,7 +154,7 @@ The input parameters used for STC3115 configuration are also important to get th
 _**I don’t know what the value is.  So, I used the generic 200 Ohms value that the driver uses if the internal resistance is unknown.  How much will this affect the results if it is off by 2 for example (i.e. if the internal resistance is actually 100 Ohms)?**_
 
 The 200 value is in mOhms and is the standard value we can observe for classical batteries. This value has a huge effect only if current is huge and STC3115 configured in power saving mode (Voltage mode).  
-For a quick first test, to keep the 200 value is enough. But it must be changed for better accuracy.
+For a first test, to keep the 200 value is enough. But it must be changed for better accuracy.
 
 ### > We didn’t follow the layout recommendations for the STC311x. 
 _**So some of the priority 1 rules in AN4324 have not been met.  Most specifically, the dedicated, short traces for the current sense resistor (both the CG and the GND sides) have not been provided.  And the GND side of the current sense resistor is directly connected to the ground plane without a separate trace to the STC3115 GND pin.  How severely can this affect the performance of the STC3115?**_

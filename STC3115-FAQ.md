@@ -97,7 +97,7 @@ Yes. All registers (including RAM registers) are cleared with a Reset.
 
 If you need to keep the RAM values after a reset, you need to copy them first to another memory (before reset), and then copy them back in RAM registers after reset.
 If the Fuel gauge will be powered down (e.g when battery is empty) and you need to keep the lastest values of RAM registers, thus you have to copy the RAM values in a non-volatile memory first, and then power down the fuel gauge.
-Once the Gas gauge is powered up again (e.g battery charged starting at mininum 2.7V), you can load the save value in the STC31115 RAM registers, so that the algorithm can continue to run properly with the latest battery information (in case the battery has not been removed).
+Once the Gas gauge is powered up again (e.g battery charged starting at mininum 2.7V), you can load the save value in the STC3115 RAM registers, so that the algorithm can continue to run properly with the latest battery information (in case the battery has not been removed).
 
 ### > Why the mixed mode of STC3115 switches sometimes to Voltage mode?
 

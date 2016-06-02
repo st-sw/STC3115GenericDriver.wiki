@@ -156,7 +156,7 @@ REG_CURRENT_THRES register is the threshold value when the Gas gauge algorithm s
 ### > In the REG_MODE register, does the gauge need to be forced active by setting the GG_RUN bit? 
 _**It looks like the gauge overwrites this bit occasionally.**_
 
-Yes.
+Yes.  
 At power up, the gas gauge performs a first battery measurement. Then it stays in Standby mode (GG_RUN = 0).
 To enable the gas gauge monitoring, you must put the Gas gauge in Operation mode (GG_RUN = 1), otherwise nothing with be measured and monitored.
 

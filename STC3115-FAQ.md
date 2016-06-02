@@ -154,7 +154,7 @@ Also the STC311x has a limited accuracy to measure very small current (near 0 A)
 REG_CURRENT_THRES register is the threshold value when the Gas gauge algorithm switches between Mixed mode and Voltage mode.
 
 ### > In the REG_MODE register, does the gauge need to be forced active by setting the GG_RUN bit? 
-It looks like the gauge overwrites this bit occasionally. 
+_**It looks like the gauge overwrites this bit occasionally. **_
 
 Yes.
 At power up, the gas gauge performs a first battery measurement. Then it stays in Standby mode (GG_RUN = 0).

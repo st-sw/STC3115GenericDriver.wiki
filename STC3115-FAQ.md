@@ -145,6 +145,25 @@ If you don't have enough I2C interfaces on your Microcontroller, you can use an 
 SOC register is clamped to 125% in case of charging.  
 At battery insertion the SOC is clamped to 100%. But the 125% clamp is used to be able to track the battery even if its capacity is higher than the one specified. (this is not the normal case)
 
+
+### > What is REG_CURRENT_THRES register ?
+
+When the gas gauge is configured in mixed mode (Voltage+Current), it switches  automatically from "Mixed mode" to "Voltage mode only" when the current is too small. Because in this case, the Voltage value has a more important impact on the Battery State of Charge estimation than the low current (around 0 Amps). 
+Also the STC311x has a limited accuracy to measure very small current (near 0 A). Current mode is more useful for higher current.
+
+REG_CURRENT_THRES register is the threshold value when the Gas gauge algorithm switches between Mixed mode and Voltage mode.
+
+### > In the REG_MODE register, does the gauge need to be forced active by setting the GG_RUN bit? 
+It looks like the gauge overwrites this bit occasionally. 
+
+Yes.
+At power up, the gas gauge performs a first battery measurement. Then it stays in Standby mode (GG_RUN = 0).
+To enable the gas gauge monitoring, you must put the Gas gauge in Operation mode (GG_RUN = 1), otherwise nothing with be measured and monitored.
+
+In a normal behavior, this register bit (GG_RUN) should not change.
+But if an error occurs (BATFAIL,  ALM_SOC, ALM_VOLT, or UVLOD), the gas gauge will stop (standby mode), wait for the error to be resolved and cleared, and then the gas gauge has to be active again (GG_RUN = 1).
+
+
 ## # Hardware specific
 ### > I don't get the 1% accuracy for the SoC reported.
 The IC layout is very important to get the best accuracy with the Gas gauge. Follow the layout recommendation in the App Note.

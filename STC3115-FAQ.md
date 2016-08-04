@@ -151,7 +151,7 @@ This over limit case usually occurs when the REG_VM_CNF configuration register i
 The equation for the register is:  
 VM_CNF = Ri × Cnom ⁄ 977.78
 
-If the VM_CNF provide incorrect OCV value, it means either Ri or Cnom is incorrect.  
+If the VM_CNF provides incorrect OCV value, it means either Ri or Cnom is incorrect.  
 Please note that Ri is the impedance seen from STC311x point of view. It means it includes the Battery internal impedance, but also the track impedance between the IC and the battery.  
 Increasing the Ri value in VM_CNF formula can avoid to have a SOC above 100%.
 

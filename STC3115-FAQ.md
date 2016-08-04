@@ -142,8 +142,19 @@ If you don't have enough I2C interfaces on your Microcontroller, you can use an 
 
 ### > What is the maximum SOC value (in %) when charging?
 
-SOC register is clamped to 125% in case of charging.  
-At battery insertion the SOC is clamped to 100%. But the 125% clamp is used to be able to track the battery even if its capacity is higher than the one specified. (this is not the normal case)
+At battery insertion, the SOC register (REG_SOC) is capped at 100%.  
+But in case of battery charging, the SOC register is capped at 125%.  
+This 125% limit going over the 100% is used to be able to track the battery even if its capacity is higher than the one specified. (This is not the normal case).
+
+This over limit case usually occurs when the REG_VM_CNF configuration register is incorrect (i.e. not corresponding to the specific hardware).
+
+The equation for the register is:  
+VM_CNF = Ri × Cnom ⁄ 977.78
+
+If the VM_CNF provide incorrect OCV value, it means either Ri or Cnom is incorrect.  
+Please note that Ri is the impedance seen from STC311x point of view. It means in include the Battery internal impedance, but also the track impedance between the IC and the battery.  
+Increasing the Ri value in VM_CNF formula can avoid to have a SOC above 100%.
+
 
 
 ### > What is REG_CURRENT_THRES register ?

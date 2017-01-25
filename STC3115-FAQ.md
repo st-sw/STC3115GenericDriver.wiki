@@ -90,6 +90,21 @@ If you don't want to use the battery detection feature, you have to force the BA
 You can find more information about BATD pin in Application note AN4324, chapter:
 “4.2 BatD pin system integration”
 
+### > Can I safely remove the BATD feature? For the most part once the battery is connected to the device, it will never be removed.
+
+In this case, if the battery will almost never been removed, you can disabled the BATD feature.
+But note that this pin is actually :BATD/CD , which has 2 features:
+-	BATD (Battery Detect)  
+and  
+-	CD (Charger Disable)  
+The CD feature is used to improve accuracy of the initial OCV measurement.
+
+See chapter: 
+"6.5 Improving accuracy of the initial OCV measurement with the advanced functions of BATD/CD and RSTIO/BATD pins"
+
+If you remove the BATD/CD  feature, you won’t have also the CD feature available (at least if you already use it).
+
+
 ### > The battery is fully charged, but the fuel gauge doesn't report 100% even after waiting 1 hour.
 The fuel gauge need to be configured depending on the battery characteristics connected to it.
 
@@ -104,6 +119,12 @@ Modify Rint in the formula, and the reported SoC will change too.
 Check also the OCV curve points are correct (see OCV registers), and it corresponds to the battery connected.
 
 OCV is the Open Circuit Voltage (when no current flows through the battery).
+
+
+### > Do we need to change the CC_CNF register during monitoring of the battery ?
+CC_CNF is fixed and does not need to be change on short term. It can be updated on long term to fit with battery aging. The aging compensation mechanism is well described in the ST design note.  
+By default, CC_CNF value has to be set with the equation mentioned in the datasheet,  and must be in line with the fresh battery parameters.
+
 
 ### > Is the gas gauge internal RAM cleared after a Soft reset ?
 Yes. All registers (including RAM registers) are cleared with a Reset.

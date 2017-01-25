@@ -26,10 +26,10 @@ But the Voltage monitoring at the resistor terminal is still 0.25%.
 For best accuracy, the fuel gauge must be soldered the closest possible to the battery.
 
 ### > What is the State of Charge accuracy ?
-The State of charge accuracy is a combination of Voltage and Current monitoring.
+The State of charge accuracy is a combination of Voltage and Current monitoring.  
 But it is dependents on HW implementation and layout, resistor precision, and SW implementation.
 
-If you follows ST recommendation, you can achieve less than 1% accuracy with simple charge/discharge cycle.
+If you follows ST recommendation, you can achieve less than 1% accuracy with simple charge/discharge cycle.  
 With more complex charge/discharge patterns (like several consecutive charges and discharges, without waiting for a full charge or full discharge), you can reach an accuracy of less than 3%.
 
 ### > What are the main features of STC3115 ?

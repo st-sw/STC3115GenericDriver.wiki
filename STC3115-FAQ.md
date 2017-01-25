@@ -84,6 +84,12 @@ If you don't use the Battery detection feature, you can force BATD pin to GND (p
 
 *  ![Figure](https://github.com/st-sw/STC3115GenericDriver/blob/master/www/Pictures/Figure%203%20-%20STC3115%20BatD%20schematic%20if%20the%20BatD%20feature%20is%20disabled%20or%20not%20used.png)
 
+### > How to disable BATD feature (Battery Detection)  ?
+Make sure to connect the BATD pin to the battery for proper functioning.  
+If you don't want to use the battery detection feature, you have to force the BATD pin to GND:
+You can find more information about BATD pin in Application note AN4324, chapter:
+“4.2 BatD pin system integration”
+
 ### > The battery is fully charged, but the fuel gauge doesn't report 100% even after waiting 1 hour.
 The fuel gauge need to be configured depending on the battery characteristics connected to it.
 

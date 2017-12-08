@@ -80,6 +80,9 @@ The BATD must be low level (‘0’) in normal conditions.
 Be sure that BATD pin is at low level.
 When BATD pin is high level, the fuel gauge detects that the battery is not connected, and it resets itself continuously until a battery is connected or the BATD pin is forced to level '0'.
 
+You can read the "BATFAIL" bit in register REG_CTRL (@Adress 0x01) to verify that the issue is due to battery detection.
+If BATFAIL == 1, it means the STC3115 has detected an error, and it will not start.
+
 If you don't use the Battery detection feature, you can force BATD pin to GND (pull-down resistor).
 
 *  ![Figure](https://github.com/st-sw/STC3115GenericDriver/blob/master/www/Pictures/Figure%203%20-%20STC3115%20BatD%20schematic%20if%20the%20BatD%20feature%20is%20disabled%20or%20not%20used.png)
@@ -199,7 +202,7 @@ _**It looks like the gauge overwrites this bit occasionally.**_
 
 Yes.  
 At power up, the gas gauge performs a first battery measurement. Then it stays in Standby mode (GG_RUN = 0).
-To enable the gas gauge monitoring, you must put the Gas gauge in Operation mode (GG_RUN = 1), otherwise nothing with be measured and monitored.
+To enable the gas gauge monitoring, you must put the Gas gauge in Operation mode (GG_RUN = 1), otherwise nothing will be measured and monitored.
 
 In a normal behavior, this register bit (GG_RUN) should not change.
 But if an error occurs (BATFAIL,  ALM_SOC, ALM_VOLT, or UVLOD), the gas gauge will stop (standby mode), wait for the error to be resolved and cleared, and then the gas gauge has to be active again (GG_RUN = 1).

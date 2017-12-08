@@ -80,7 +80,7 @@ The BATD must be low level (‘0’) in normal conditions.
 Be sure that BATD pin is at low level.
 When BATD pin is high level, the fuel gauge detects that the battery is not connected, and it resets itself continuously until a battery is connected or the BATD pin is forced to level '0'.
 
-You can read the "BATFAIL" bit in register REG_CTRL (@Adress 0x01) to verify that the issue is due to battery detection.
+You can read the "BATFAIL" bit in register REG_CTRL (@Address 0x01) to verify that the issue is due to battery detection.
 If BATFAIL == 1, it means the STC3115 has detected an error, and it will not start.
 
 If you don't use the Battery detection feature, you can force BATD pin to GND (pull-down resistor).
